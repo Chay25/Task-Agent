@@ -1,0 +1,23 @@
+Meeting Notes — Q1 Planning
+
+Attendees: Sarah, Raj, Maria, Tom
+
+Topics discussed:
+1. Product roadmap for Q1
+2. Hiring plans — 3 new engineers
+3. Marketing campaign launch in February
+4. Customer feedback themes from December
+
+Key decisions:
+- Ship the new dashboard by January 31
+- Focus marketing on enterprise customers
+- Increase support team by 2 people
+- Quarterly review meeting set for March 28
+
+Action items:
+- Sarah: finalize hiring requirements by Friday
+- Raj: draft technical spec for dashboard
+- Maria: prepare marketing brief
+- Tom: customer research synthesis
+
+Next meeting: January 15 at 2pm
