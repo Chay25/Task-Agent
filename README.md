@@ -1,6 +1,7 @@
 # 🤖 TaskAgent
 
-**An AI agent that breaks down tasks, uses tools, and completes goals autonomously.** Give it a task in plain English, and it'll plan, execute, and deliver — like a tiny digital assistant that can actually *do* things.
+TaskAgent is a Python-based AI agent that interprets natural-language requests, breaks complex tasks into manageable steps, and uses available tools to execute multi-step workflows. The project demonstrates agent-based automation, tool integration, and task execution through a simple user interface.
+ Copy description
 
 ![Python](https://img.shields.io/badge/Python-3.9+-blue)
 ![AI Agents](https://img.shields.io/badge/AI-Agents-purple)
